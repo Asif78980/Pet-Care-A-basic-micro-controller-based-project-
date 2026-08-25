@@ -1,1 +1,1 @@
-# Pet-Care-A-basic-micro-controller-based-project-
+# Pet-Care-A basic micro controller based project
